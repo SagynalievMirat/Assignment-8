@@ -1,0 +1,5 @@
+4
+Amina 90 75 60
+Adam 65 49 90
+Daniel 50 50 50
+Sara 80 85 90

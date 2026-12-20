@@ -1,0 +1,10 @@
+First date: February 29, 2024
+Second date: March 2, 2024
+Invalid date test: Error: invalid date.
+Day of week: Thursday
+Difference: 2 days
+Updating first date:
+December 31, 2023
+Sorted dates:
+December 31, 2023
+March 2, 2024

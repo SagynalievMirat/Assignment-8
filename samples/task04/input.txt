@@ -1,0 +1,6 @@
+5
+Bishkek -3
+Osh 4
+Naryn -10
+Talas 1
+Batken 4

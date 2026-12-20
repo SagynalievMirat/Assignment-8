@@ -1,0 +1,4 @@
+1500
+deposit 400
+withdraw 250
+deposit 150
