@@ -1,11 +1,5 @@
 # Assignment 8 — Classes and Objects
 
-Java solutions for all 11 tasks. Each task has its own package and Java file.
-
-Open the project in IntelliJ IDEA, select JDK 17 or later, and mark `src` as Sources Root if needed. Run the main method in the appropriate file. Each example below is an original test case.
-
-For Task 5, press Enter on an empty line after entering the last operation. For Task 10, the author is one word, as in the assignment; titles may contain spaces. Task 11 uses the standard Java date API and expects four lines (day month year).
-
 ## Task 1 — Student Grades
 Source: `src/task01/Task01.java`
 
@@ -204,10 +198,3 @@ Sorted dates:
 December 31, 2023
 March 2, 2024
 ```
-
-## Submit
-Create a new GitHub repository, add all project files, and push them.
-Submit the repository URL to the assignment page.
-
-## Verification
-All 11 supplied sample input/output pairs were executed and checked using Java 21.
